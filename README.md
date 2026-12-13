@@ -1,36 +1,35 @@
-<h1 align="center">notwavvy</h1>
-
-###
-
-<h3 align="center">Tech Stack</h3>
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" title="Python" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" title="Git" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" title="GitHub" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" title="VS Code" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=435&lines=notwavvy" alt="notwavvy" />
 </div>
 
-###
+<br/>
 
-<h3 align="center">GitHub Stats</h3>
+### ⚡ Stack
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=notwavvy&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=notwavvy&theme=bear&hide_border=true&layout=compact&locale=ru" height="165" alt="Top Languages" />
+<p>
+  <img src="https://img.shields.io/badge/Python-1A1B26?style=for-the-badge&logo=python&logoColor=7AA2F7" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-1A1B26?style=for-the-badge&logo=git&logoColor=F7768E" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-1A1B26?style=for-the-badge&logo=visualstudiocode&logoColor=7DCFFF" alt="VS Code" />
 </p>
 
-###
+### 📊 Activity
 
-<h3 align="center">Contacts</h3>
+<p>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=notwavvy&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&locale=ru" height="170" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=notwavvy&theme=tokyonight&hide_border=true&locale=ru" height="170" alt="GitHub Streak" />
+</p>
 
-<div align="center">
-  <a href="https://t.me/notwavvy"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="36" alt="Telegram" title="Telegram" /></a>
-  <img width="16" />
-  <a href="https://discord.com/users/1134735670313758780"><img src="https://skillicons.dev/icons?i=discord" height="40" alt="Discord: @neacccc" title="Discord: @neacccc" /></a>
-  <img width="16" />
-  <a href="https://soundcloud.com/notwavvy"><img src="https://cdn.simpleicons.org/soundcloud/FF5500" height="36" alt="SoundCloud" title="SoundCloud" /></a>
-</div>
+### 📌 Featured Project
+
+<p>
+  <a href="https://github.com/notwavvy/AgyPatch"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=notwavvy&repo=AgyPatch&theme=tokyonight&hide_border=true" alt="AgyPatch" /></a>
+</p>
+
+### 🌐 Contacts
+
+<p>
+  <a href="https://t.me/notwavvy"><img src="https://img.shields.io/badge/Telegram-1A1B26?style=for-the-badge&logo=telegram&logoColor=7DCFFF" alt="Telegram" /></a>
+  <a href="https://discord.com/users/1134735670313758780"><img src="https://img.shields.io/badge/Discord-1A1B26?style=for-the-badge&logo=discord&logoColor=7AA2F7" alt="Discord" /></a>
+  <a href="https://soundcloud.com/notwavvy"><img src="https://img.shields.io/badge/SoundCloud-1A1B26?style=for-the-badge&logo=soundcloud&logoColor=FF9E64" alt="SoundCloud" /></a>
+</p>
