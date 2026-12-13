@@ -21,13 +21,9 @@
 ###
 
 <div align="center">
-  <a href="https://t.me/notwavvy">
-    <img src="https://img.shields.io/badge/Telegram-1f1f1f?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
+  <a href="https://t.me/notwavvy"><img src="https://img.shields.io/badge/Telegram-1f1f1f?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <img width="8" />
-  <img src="https://img.shields.io/badge/Discord-@neacccc-1f1f1f?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <img src="https://img.shields.io/badge/Discord%20%40neacccc-1f1f1f?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   <img width="8" />
-  <a href="https://soundcloud.com/notwavvy">
-    <img src="https://img.shields.io/badge/SoundCloud-1f1f1f?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud" />
-  </a>
+  <a href="https://soundcloud.com/notwavvy"><img src="https://img.shields.io/badge/SoundCloud-1f1f1f?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud" /></a>
 </div>
