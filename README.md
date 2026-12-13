@@ -10,8 +10,6 @@
   <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git" />
   <img width="6" />
   <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  <img width="6" />
-  <img src="https://img.shields.io/badge/VS%20Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" />
 </div>
 
 <br/>
@@ -23,7 +21,9 @@
 
 <br/>
 
-<h3 align="center">Contacts</h3>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Contacts" alt="Contacts" />
+</div>
 
 <div align="center">
   <a href="https://t.me/notwavvy"><img src="https://img.shields.io/badge/Telegram-161B22?style=for-the-badge&logo=telegram&logoColor=FFFFFF" alt="Telegram" /></a>
