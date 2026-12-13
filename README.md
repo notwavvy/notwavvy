@@ -15,12 +15,12 @@
 ###
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=notwavvy&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=notwavvy&theme=bear&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" />
 </p>
 
 ###
 
-<h3 align="center">Контакты</h3>
+<h2 align="center">Contacts</h2>
 
 <div align="center">
   <a href="https://t.me/notwavvy"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="36" alt="Telegram" /></a>
