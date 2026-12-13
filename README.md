@@ -1,7 +1,7 @@
 <h1 align="center">notwavvy</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=notwavvy&label=Просмотры&color=555555&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=notwavvy&label=Views&color=555555&style=flat-square" alt="Profile views" />
 </p>
 
 ###
@@ -20,12 +20,6 @@
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=notwavvy&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru" alt="GitHub Stats" />
-</p>
-
-###
-
-<p align="center">
-  <img src="https://github-profile-trophy-tawny.vercel.app/?username=notwavvy&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 </p>
 
 ###
