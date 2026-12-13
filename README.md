@@ -23,7 +23,7 @@
 <div align="center">
   <a href="https://t.me/notwavvy"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="36" alt="Telegram" /></a>
   <img width="16" />
-  <img src="https://skillicons.dev/icons?i=discord" height="40" alt="Discord: @neacccc" title="Discord: @neacccc" />
+  <a href="https://discord.com/users/1134735670313758780"><img src="https://skillicons.dev/icons?i=discord" height="40" alt="Discord: @neacccc" title="Discord: @neacccc" /></a>
   <img width="16" />
   <a href="https://soundcloud.com/notwavvy"><img src="https://cdn.simpleicons.org/soundcloud/FF5500" height="36" alt="SoundCloud" /></a>
 </div>
