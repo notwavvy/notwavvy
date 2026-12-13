@@ -20,6 +20,8 @@
 
 ###
 
+<h3 align="center">Контакты</h3>
+
 <div align="center">
   <a href="https://t.me/notwavvy"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="36" alt="Telegram" /></a>
   <img width="16" />
